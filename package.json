@@ -1,0 +1,15 @@
+{
+  "name": "@94ljy/monorepo",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm -r test:e2e"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

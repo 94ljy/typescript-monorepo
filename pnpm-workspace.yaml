@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - libs/*
+
+onlyBuiltDependencies:
+  - '@nestjs/core'
+  - bcrypt
+  - unrs-resolver
