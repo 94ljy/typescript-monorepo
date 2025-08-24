@@ -1,5 +1,5 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
-import { PrismaClient } from '../../../database/prisma';
+import { PrismaClient } from '../../database/prisma';
 import * as bcrypt from 'bcrypt';
 
 @Injectable()

@@ -1,7 +1,7 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { AuthService } from '../src/domain/services/auth/auth.service';
-import { DatabaseModule } from '../src/database/database.module';
-import { PrismaClient } from '../src/database/prisma';
+import { AuthService } from '../src/domain/services';
+import { DatabaseModule } from '../src/database/';
+import { PrismaClient } from '../src/database/';
 
 interface UserData {
   id: string;
